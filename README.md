@@ -2,7 +2,7 @@
 
 **Bursa Teknik Üniversitesi** - Bilgisayar Mühendisliği Bölümü  
 **Ders:** Algoritmalar ve Programlama (2026-2027 Güz Dönemi)  
-**Hazırlayan:** Faruk Nafiz Yüksel ([26360859042]
+**Hazırlayan:** Faruk Nafiz Yüksel ([26360859042])
 
 ## Proje Hakkında
 Bu proje, bir malzeme mühendisinin laboratuvar ortamında 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum ve Cam) üzerinde gerçekleştirdiği 9 temel ısıl deneyi simüle eden konsol tabanlı bir C uygulamasıdır. 
