@@ -1,4 +1,3 @@
-[github_proje_readme_dosyas.md](https://github.com/user-attachments/files/36431002/github_proje_readme_dosyas.md)
 # Malzeme Isıl Deney Simülasyonu (C)
 
 **Bursa Teknik Üniversitesi**  
